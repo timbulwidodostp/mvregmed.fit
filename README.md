@@ -1,6 +1,8 @@
 # mvregmed.fit
 Multivariate regularized mediation model Use mvregmed.fit (regmed) With (In) R Software
 
+https://www.youtube.com/watch?v=mNFwBA7kjHw
+
 Olah Data Semarang
 
 WA: +6285227746673 (085227746673)
